@@ -407,5 +407,3 @@ sudo apt-get install tmux
 tmux
 ./xmrig
 ````
-
-Open Source Project by [Parveen Bhadoo](https://www.parveenbhadoo.com)
