@@ -407,3 +407,26 @@ sudo apt-get install tmux
 tmux
 ./xmrig
 ````
+
+### Docker CMDs
+
+* You can also Delete the Container using below if needed.
+
+````
+sudo docker stop $(docker ps -a -q)
+sudo docker rm $(docker ps -a -q)
+````
+
+* You can also remove pulled image to pull latest image again.
+
+````
+sudo docker images -a
+  
+sudo docker rmi Image Image2
+````
+
+###  [MirrorX](https://github.com/iamLiquidX/MirrorX/wiki/How-To-Deploy) CMDs for AWSPythonBot
+
+````
+sudo docker-compose up
+````
