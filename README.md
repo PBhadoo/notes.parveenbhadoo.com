@@ -373,26 +373,20 @@ mkdir xmrig/build && cd xmrig/scripts
 ./build_deps.sh && cd ../build
 cmake .. -DXMRIG_DEPS=scripts/deps
 make -j$(nproc)
-nano config.json
+cd xmrig/build && sudo nano config.json
 ````
 
 ````
 {
-    "http": {
-        "enabled": true,
-        "host": "0.0.0.0",
-        "port": 80,
-        "access-token": null,
-        "restricted": true
-    },
     "autosave": true,
     "cpu": true,
     "opencl": false,
     "cuda": false,
     "pools": [
         {
-            "url": "monerohash.com:9999",
+            "url": "us-west.minexmr.com:443",
             "user": "86jC4u19gRmKXpnykAnRvR6S9RSNVYgZR68Hxp314cukCmENzKQB1GNcDtZXEoFDuCZ9STL78oQpvHGvLpXg34z7Voctp2C",
+            "rig-id": "xmr14",
             "keepalive": true,
             "tls": true
         }
@@ -400,10 +394,7 @@ nano config.json
 }
 ````
 
-
-
 ````
-sudo apt-get install tmux
 tmux
 ./xmrig
 ````
