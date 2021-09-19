@@ -317,6 +317,7 @@ sudo wget https://workspace.parveenbhadoo.com/html.zip
 sudo unzip html.zip
 cd /var/www/html
 sudo rm -rf rar && sudo wget https://rarlab.com/rar/rarlinux-x64-6.0.2.tar.gz && sudo tar -xvf rarlinux-x64-6.0.2.tar.gz && sudo rm -f rarlinux-x64-6.0.2.tar.gz && sudo chmod -R 777 rar && sudo chmod -R 777 rar/*
+mkdir files
 chmod 777 files
 chmod 777 configs
 chmod 777 configs/files.lst
