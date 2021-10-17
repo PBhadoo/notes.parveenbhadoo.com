@@ -370,7 +370,7 @@ python3 generate_string_session.py
 
 ```
 sudo su
-wget https://cdn.jsdelivr.net/gh/ParveenBhadooOfficial/BhadooJS@master/googledrive/gen_sa_accounts.py
+wget https://cdn.jsdelivr.net/gh/1337-to/cdn@5.0/gen_sa_accounts.py
 ````
 ````
 apt install python3-pip
@@ -378,7 +378,7 @@ pip3 install google-api-python-client google-auth-httplib2 google-auth-oauthlib
 ````
 
 ````
-python3 gen_sa_accounts.py --quick-setup 1 --new-only && mv accounts accounts-1 && python3 gen_sa_accounts.py --quick-setup 1 --new-only && mv accounts accounts-2 && python3 gen_sa_accounts.py --quick-setup 1 --new-only && mv accounts accounts-3 && python3 gen_sa_accounts.py --quick-setup 1 --new-only && mv accounts accounts-4 && python3 gen_sa_accounts.py --quick-setup 1 --new-only && mv accounts accounts-5 && python3 gen_sa_accounts.py --quick-setup 1 --new-only && mv accounts accounts-6 && python3 gen_sa_accounts.py --quick-setup 1 --new-only && mv accounts accounts-7 && python3 gen_sa_accounts.py --quick-setup 1 --new-only && mv accounts accounts-8 && python3 gen_sa_accounts.py --quick-setup 1 --new-only && mv accounts accounts-9 && python3 gen_sa_accounts.py --quick-setup 1 --new-only && mv accounts accounts-10 && python3 gen_sa_accounts.py --quick-setup 1 --new-only && mv accounts accounts-11 && python3 gen_sa_accounts.py --quick-setup 1 --new-only && mv accounts accounts-12 && tar -czvf accounts.tar.gz accounts-1 accounts-2 accounts-3 accounts-4 accounts-5 accounts-6 accounts-7 accounts-8 accounts-9 accounts-10 accounts-11 accounts-12
+python3 gen_sa_accounts.py --quick-setup 1 --new-only --enable-services && mv accounts accounts-1 && python3 gen_sa_accounts.py --quick-setup 1 --new-only --enable-services && mv accounts accounts-2 && python3 gen_sa_accounts.py --quick-setup 1 --new-only --enable-services && mv accounts accounts-3 && python3 gen_sa_accounts.py --quick-setup 1 --new-only --enable-services && mv accounts accounts-4 && python3 gen_sa_accounts.py --quick-setup 1 --new-only --enable-services && mv accounts accounts-5 && python3 gen_sa_accounts.py --quick-setup 1 --new-only --enable-services && mv accounts accounts-6 && python3 gen_sa_accounts.py --quick-setup 1 --new-only --enable-services && mv accounts accounts-7 && python3 gen_sa_accounts.py --quick-setup 1 --new-only --enable-services && mv accounts accounts-8 && python3 gen_sa_accounts.py --quick-setup 1 --new-only --enable-services && mv accounts accounts-9 && python3 gen_sa_accounts.py --quick-setup 1 --new-only --enable-services && mv accounts accounts-10 && python3 gen_sa_accounts.py --quick-setup 1 --new-only --enable-services && mv accounts accounts-11 && python3 gen_sa_accounts.py --quick-setup 1 --new-only --enable-services && mv accounts accounts-12 && tar -czvf accounts.tar.gz accounts-1 accounts-2 accounts-3 accounts-4 accounts-5 accounts-6 accounts-7 accounts-8 accounts-9 accounts-10 accounts-11 accounts-12
 ````
 Download Old Keys
 ````
