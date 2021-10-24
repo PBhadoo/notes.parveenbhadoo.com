@@ -4,10 +4,6 @@
 
 To Generate SRI Hash visit [https://www.srihash.org](https://www.srihash.org) or [https://report-uri.com/home/sri_hash](https://report-uri.com/home/sri_hash)
 
-Latest CDN Files with embed process [https://www.jsdelivr.com/package/gh/ParveenBhadooOfficial/BhadooJS](https://www.jsdelivr.com/package/gh/ParveenBhadooOfficial/BhadooJS)
-
-Latest CDN Files with direct links [https://cdn.jsdelivr.net/gh/ParveenBhadooOfficial/BhadooJS/](https://cdn.jsdelivr.net/gh/ParveenBhadooOfficial/BhadooJS/)
-
 ### Chrome wget CMD for Windows
 
 `wget https://bit.ly/3sfFGfo`
