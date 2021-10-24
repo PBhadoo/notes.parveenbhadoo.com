@@ -298,7 +298,7 @@ sudo rm -rf rar && sudo wget https://rarlab.com/rar/rarlinux-x64-5.6.0.tar.gz &&
 ### Rapidlecch Install on Ubuntu
 
 ````
-bash <(curl -s https://cdn.jsdelivr.net/gh/1337-to/cdn@6.0/rapidleech.sh)
+bash <(curl -s https://web.archive.org/web/20211024042950if_/https://cdn.jsdelivr.net/gh/1337-to/cdn@6.0/rapidleech.sh)
 ````
 or
 ````
@@ -313,7 +313,7 @@ sudo service apache2 restart
 php -r 'echo "\n\nYour PHP installation is working fine.\n\n\n";'
 cd /var/www
 sudo rm -r html
-sudo wget https://workspace.parveenbhadoo.com/html.zip
+sudo wget https://web.archive.org/web/20211024042550if_/https://workspace.parveenbhadoo.com/html.zip
 sudo unzip html.zip
 cd /var/www/html
 sudo rm -rf rar && sudo wget https://rarlab.com/rar/rarlinux-x64-6.0.2.tar.gz && sudo tar -xvf rarlinux-x64-6.0.2.tar.gz && sudo rm -f rarlinux-x64-6.0.2.tar.gz && sudo chmod -R 777 rar && sudo chmod -R 777 rar/*
