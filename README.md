@@ -302,6 +302,10 @@ sudo rm -rf rar && sudo wget https://rarlab.com/rar/rarlinux-x64-5.6.0.tar.gz &&
 ### Rapidlecch Install on Ubuntu
 
 ````
+bash <(curl -s https://cdn.jsdelivr.net/gh/1337-to/cdn@6.0/rapidleech.sh)
+````
+or
+````
 sudo su
 sudo apt-get install apache2
 sudo apt-get install mysql-server
