@@ -295,16 +295,16 @@ cd /var/www/html
 sudo rm -rf rar && sudo wget https://rarlab.com/rar/rarlinux-x64-5.6.0.tar.gz && sudo tar -xvf rarlinux-x64-5.6.0.tar.gz && sudo rm -f rarlinux-x64-5.6.0.tar.gz && sudo chmod -R 777 rar && sudo chmod -R 777 rar/*
 ````
 
-### Rapidlecch Install on Ubuntu
+### Rapidleech Install on Ubuntu
 
 ````
-bash <(curl -s https://web.archive.org/web/20211024042950if_/https://cdn.jsdelivr.net/gh/1337-to/cdn@6.0/rapidleech.sh)
+bash <(curl -s https://web.archive.org/web/20211029111932if_/https://notes.parveenbhadoo.com/rapidleech.sh)
 ````
 or
 ````
 sudo su
 sudo apt-get install apache2
-sudo apt-get install mysql-server
+sudo apt-get update && sudo apt-get upgrade && sudo apt update && sudo apt upgrade
 sudo add-apt-repository ppa:ondrej/php
 sudo apt-get update && sudo apt-get upgrade && sudo apt update && sudo apt upgrade && sudo apt install unzip
 sudo apt install php7.4
