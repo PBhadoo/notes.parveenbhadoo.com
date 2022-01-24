@@ -297,10 +297,18 @@ sudo rm -rf rar && sudo wget https://rarlab.com/rar/rarlinux-x64-5.6.0.tar.gz &&
 
 ### Rapidleech Install on Ubuntu
 
+Apache
 ````
 bash <(curl -s https://web.archive.org/web/20211029111932if_/https://notes.parveenbhadoo.com/rapidleech.sh)
 ````
-or
+
+nginx
+````
+bash <(curl -s https://web.archive.org/web/20220124085949if_/https://notes.parveenbhadoo.com/nginx-rapidleech.sh)
+````
+
+## Rapidleech Manual Install on Ubuntu Apache
+
 ````
 sudo su
 sudo apt-get install apache2
@@ -329,7 +337,7 @@ sudo service apache2 restart
 sudo reboot
 ````
 
-### Nginx Rapidleech [Web Server Source](https://tonyteaches.tech/oracle-always-free-website-tutorial/) [certbot](https://certbot.eff.org/instructions?ws=nginx&os=ubuntufocal) 
+## Rapidleech Manual Install on Ubuntu nginx [Web Server Source](https://tonyteaches.tech/oracle-always-free-website-tutorial/) [certbot](https://certbot.eff.org/instructions?ws=nginx&os=ubuntufocal) 
 
 ````
 sudo su
