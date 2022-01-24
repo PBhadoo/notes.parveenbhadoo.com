@@ -329,6 +329,39 @@ sudo service apache2 restart
 sudo reboot
 ````
 
+### Nginx Rapidleech [Web Server Source](https://tonyteaches.tech/oracle-always-free-website-tutorial/) [certbot](https://certbot.eff.org/instructions?ws=nginx&os=ubuntufocal) 
+
+````
+sudo su
+sudo apt-get update && sudo apt-get upgrade && sudo apt update && sudo apt upgrade
+sudo apt install nginx php-curl php-gd php-zip php-fpm
+sudo add-apt-repository ppa:ondrej/php
+sudo apt install php7.4
+sudo apt install php7.4-common php7.4-mysql php7.4-xml php7.4-xmlrpc php7.4-curl php7.4-gd php7.4-imagick php7.4-cli php7.4-dev php7.4-imap php7.4-mbstring php7.4-opcache php7.4-soap php7.4-zip php7.4-intl -y
+php -r 'echo "\n\nYour PHP installation is working fine.\n\n\n";'
+sudo apt-get update && sudo apt-get upgrade && sudo apt update && sudo apt upgrade && sudo apt install unzip
+sudo iptables -I INPUT 6 -m state --state NEW -p tcp --dport 80 -j ACCEPT
+sudo iptables -I INPUT 6 -m state --state NEW -p tcp --dport 443 -j ACCEPT
+sudo netfilter-persistent save
+sudo rm /var/www/html/index.nginx-debian.html
+cd /var/www
+sudo rm -r html
+sudo wget https://web.archive.org/web/20211024042550if_/https://workspace.parveenbhadoo.com/html.zip
+sudo unzip html.zip
+cd /var/www/html
+sudo rm -rf rar && sudo wget https://rarlab.com/rar/rarlinux-x64-6.0.2.tar.gz && sudo tar -xvf rarlinux-x64-6.0.2.tar.gz && sudo rm -f rarlinux-x64-6.0.2.tar.gz && sudo chmod -R 777 rar && sudo chmod -R 777 rar/*
+mkdir files
+chmod 777 files
+chmod 777 configs
+chmod 777 configs/files.lst
+sudo snap install core; sudo snap refresh core
+sudo snap install --classic certbot
+sudo ln -s /snap/bin/certbot /usr/bin/certbot
+sudo certbot --nginx
+sudo systemctl restart nginx
+sudo nano /etc/nginx/sites-available/default
+````
+
 ### LAMP on Ubuntu - [Source](https://web.archive.org/web/20180323030918/https://howtoubuntu.org/how-to-install-lamp-on-ubuntu) [PHP](https://web.archive.org/web/20200923164429/https://www.cloudbooklet.com/upgrade-php-version-to-php-7-4-on-ubuntu/)
 
 ````
