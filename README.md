@@ -411,7 +411,7 @@ python3 generate_string_session.py
 
 ```
 sudo su
-wget https://cdn.jsdelivr.net/gh/1337-to/cdn@5.0/gen_sa_accounts.py
+wget https://cdn.jsdelivr.net/gh/1337-to/cdn@9.0/gen_sa_accounts.py
 ````
 ````
 apt install python3-pip
