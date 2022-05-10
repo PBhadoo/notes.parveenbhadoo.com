@@ -370,6 +370,13 @@ sudo systemctl restart nginx
 sudo nano /etc/nginx/sites-available/default
 ````
 
+#### Use Below Commands for Oracle Cloud to Work
+
+````
+sudo iptables -I INPUT 6 -m state --state NEW -p tcp --dport 80 -j ACCEPT
+sudo netfilter-persistent save
+````
+
 ### LAMP on Ubuntu - [Source](https://web.archive.org/web/20180323030918/https://howtoubuntu.org/how-to-install-lamp-on-ubuntu) [PHP](https://web.archive.org/web/20200923164429/https://www.cloudbooklet.com/upgrade-php-version-to-php-7-4-on-ubuntu/)
 
 ````
@@ -383,6 +390,10 @@ sudo service apache2 restart
 php -r 'echo "\n\nYour PHP installation is working fine.\n\n\n";'
 cd /var/www/html
 ````
+
+### WordPress on Ubuntu nginx
+
+[Saved Archive](https://web.archive.org/web/20220510140614/https://www.prowebtips.com/install-wordpress-with-nginx-ubuntu-20-04/)
 
 ### Personal CMDs for Aria Bot
 
