@@ -515,3 +515,19 @@ sudo pip3 install docker-compose
 sudo docker-compose up -d
 sudo docker-compose up
 ````
+
+### Cloudflare Workers Function to Get Date Time, Path and Edit the Telegram Message in Channel
+
+````
+    const LOG_URL = "https://api.telegram.org/botXXXXXXXXXXXXXXXXXXXXXXXXXXXX/editMessageText?chat_id=-100XXXXXXXXXX&message_id=XX&text=Last Visited URL (No users are tracked)"
+
+    function postLog() {
+      let stampDate = Date.now();
+      let localDate = new Date (stampDate);
+      return fetch(LOG_URL+"\n\nTime: "+localDate+"\nPath: "+path, {
+         method: "GET",
+         //body: data,
+        })
+    }
+    postLog()
+````
