@@ -447,6 +447,16 @@ arguments are inside the gen_sa_accounts.py file
 
 Line 148, change Index as per needs for file name sequence.
 
+For Windows using PowerShell - Get Emails from 0-99 Projects, saved in emails.txt File
+
+````
+$emails = Get-ChildItem .\**.json |Get-Content -Raw |ConvertFrom-Json |Select -ExpandProperty client_email >>emails.txt
+````
+
+````
+$emails = Get-ChildItem D:\GitLab_Projects\bill\50\**.json |Get-Content -Raw |ConvertFrom-Json |Select -ExpandProperty client_email >>D:\GitLab_Projects\bill\50\emails.txt
+````
+
 ### Change HH Workers URL impact
 
 * https://github.com/BhadooCloud/1337x-proxy/blob/main/_redirects
