@@ -462,6 +462,17 @@ $emails = Get-ChildItem .\**.json |Get-Content -Raw |ConvertFrom-Json |Select -E
 $emails = Get-ChildItem D:\GitLab_Projects\bill\50\**.json |Get-Content -Raw |ConvertFrom-Json |Select -ExpandProperty client_email >>D:\GitLab_Projects\bill\50\emails.txt
 ````
 
+Get all SAs in Serial Mode
+
+````
+pip3 install gdnan
+python3
+from gdnan import GoogleDrive
+a = GoogleDrive("accounts")
+CTRL - C 
+Done
+````
+
 ### Change HH Workers URL impact
 
 * https://github.com/BhadooCloud/1337x-proxy/blob/main/_redirects
