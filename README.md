@@ -417,8 +417,8 @@ python3 generate_string_session.py
 
 ### Generate SAs for Google Drive
 
-* Enable API [1](https://console.cloud.google.com/apis/library/drive.googleapis.com) and [2](https://console.cloud.google.com/apis/library/iam.googleapis.com)
-* Get Make credentials.json
+* Enable API [1](https://console.cloud.google.com/apis/library/drive.googleapis.com) and [2](https://console.cloud.google.com/apis/library/iam.googleapis.com) and [3](https://console.cloud.google.com/apis/api/iamcredentials.googleapis.com)
+* Get Make credentials.json for Desktop App
 
 ```
 sudo su
@@ -430,12 +430,22 @@ pip3 install google-api-python-client google-auth-httplib2 google-auth-oauthlib
 ````
 
 ````
-python3 gen_sa_accounts.py --quick-setup 1 --new-only --enable-services && mv accounts accounts-1 && python3 gen_sa_accounts.py --quick-setup 1 --new-only --enable-services && mv accounts accounts-2 && python3 gen_sa_accounts.py --quick-setup 1 --new-only --enable-services && mv accounts accounts-3 && python3 gen_sa_accounts.py --quick-setup 1 --new-only --enable-services && mv accounts accounts-4 && python3 gen_sa_accounts.py --quick-setup 1 --new-only --enable-services && mv accounts accounts-5 && python3 gen_sa_accounts.py --quick-setup 1 --new-only --enable-services && mv accounts accounts-6 && python3 gen_sa_accounts.py --quick-setup 1 --new-only --enable-services && mv accounts accounts-7 && python3 gen_sa_accounts.py --quick-setup 1 --new-only --enable-services && mv accounts accounts-8 && python3 gen_sa_accounts.py --quick-setup 1 --new-only --enable-services && mv accounts accounts-9 && python3 gen_sa_accounts.py --quick-setup 1 --new-only --enable-services && mv accounts accounts-10 && python3 gen_sa_accounts.py --quick-setup 1 --new-only --enable-services && mv accounts accounts-11 && python3 gen_sa_accounts.py --quick-setup 1 --new-only --enable-services && mv accounts accounts-12 && tar -czvf accounts.tar.gz accounts-1 accounts-2 accounts-3 accounts-4 accounts-5 accounts-6 accounts-7 accounts-8 accounts-9 accounts-10 accounts-11 accounts-12
+python gen_sa_accounts.py --quick-setup 1 --new-only -p 1
+````
+
+````
+python gen_sa_accounts.py --quick-setup 1 --new-only -p 1 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 2 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 3 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 4 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 5 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 6 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 7 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 8 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 9 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 10 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 11 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 12 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 13 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 14 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 15 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 16 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 17 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 18 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 19 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 20 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 21 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 22 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 23 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 24 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 25 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 26 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 27 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 28 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 29 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 30 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 31 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 32 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 33 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 34 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 35 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 36 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 37 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 38 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 39 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 40 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 41 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 42 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 43 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 44 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 45 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 46 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 47 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 48 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 49 && python gen_sa_accounts.py --quick-setup 1 --new-only -p 50
 ````
 Download Old Keys
 ````
 python3 gen_sa_accounts.py --download-keys project_id
 ````
+All Commands
+````
+arguments are inside the gen_sa_accounts.py file
+````
+
+Line 148, change Index as per needs for file name sequence.
 
 ### Change HH Workers URL impact
 
