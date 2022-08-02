@@ -960,3 +960,11 @@ sudo docker-compose up
     }
     postLog()
 ````
+
+### Simple Torrent Deployment Seeder
+
+````
+sudo su
+bash <(curl -s https://gitlab.com/ParveenBhadooOfficial/bhadoo-cloud/-/raw/main/aws-lightsail-install-advanced.sh)
+docker run --name ct -d -p 80:3000 -v /path/to/my/downloads:/downloads -v /path/to/my/torrents:/torrents boypt/cloud-torrent
+````
