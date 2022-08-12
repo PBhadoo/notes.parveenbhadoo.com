@@ -980,3 +980,11 @@ docker run -d -p 8000:8000 -p 9443:9443 --name portainer --restart=always -v /va
 * use ip:9443 to open admin panel of Portainer
 * Add this [Template](https://raw.githubusercontent.com/nashosted/self-hosted-template/master/template.json) in Local and then Settings
 * Then install Jackett using App Templates.
+
+### ffmpeg convert .ts to .mp4 fast on Windows Batch Command
+
+* move 3 files from bin folder of ffmpeg to the folder your files are
+* open cmd and go to that folder
+* `for %i in (*.ts) do ffmpeg -i "%i" -map 0 -c copy "%~ni.mp4"`
+* Done. Enjoy
+* for ref. original command is `ffmpeg -i input.ts -map 0 -c copy output.mp4`
