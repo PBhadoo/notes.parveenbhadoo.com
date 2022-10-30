@@ -990,3 +990,10 @@ docker run -d -p 8000:8000 -p 9443:9443 --name portainer --restart=always -v /va
 * for ref. original command is `ffmpeg -i input.ts -map 0 -c copy output.mp4`
 * to delete file after convert use `for %i in (*.ts) do ffmpeg -i "%i" -map 0 -c copy "%~ni.mp4" && del /f "%i"`
 * to do all sub folders at once use `for /r %i in (*.ts) do ffmpeg -i "%i" -map 0 -c copy "%~dpni.mp4" && del /f "%i"`
+
+### Ubuntu SSH key to Password Switching
+
+* sudo nano /etc/ssh/sshd_config
+* `Change PasswordAuthentication no to yes`
+* sudo passwd ubuntu
+* sudo service ssh restart
