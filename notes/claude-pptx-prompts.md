@@ -41,6 +41,8 @@ If Claude stops in the middle, write `continue`.
 
 ### Technical Services and IT
 
+Background reading on CCTNS, ICJS, cyber, Dial 112 and forensics: [Police Technical Services Notes](/police-tech-notes).
+
 | Subject | Page |
 |---|---|
 | IT project proposal | [Open](/pptx-tech-it-proposal) |
