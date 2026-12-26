@@ -230,3 +230,6 @@ section:first-of-type .section-title { margin-top: 0; }
   .topbar, .copy, .skip { display: none !important; }
   .note { border: 0; background: none; }
 }
+
+/* Long prompts wrap instead of scrolling sideways. */
+.markdown pre:has(> code.language-text) { white-space: pre-wrap; overflow-wrap: anywhere; }

@@ -20,6 +20,8 @@ Note text in Markdown.
 
 Colors: default, red, orange, yellow, green, teal, blue, purple, pink, gray.
 
+Optional: `hidden: true` shows the note on the home page only in search results; `parent: slug` makes its back link point to that note.
+
 ## Build
 
 ```
