@@ -71,6 +71,9 @@ function parseNote(file, source) {
     pinned: String(meta.pinned).toLowerCase() === 'true',
     color: COLORS.has(color) ? color : 'default',
     description: meta.description || '',
+    // Hidden notes show on the home page only as search results.
+    hidden: String(meta.hidden).toLowerCase() === 'true',
+    parent: meta.parent || '',
     body: match[2].trim(),
   };
 }
@@ -129,7 +132,7 @@ ${content}
 function card(note) {
   const text = note.text || note.description;
   const preview = text.length > PREVIEW_CHARS ? `${text.slice(0, PREVIEW_CHARS).trimEnd()}…` : text;
-  return `<li class="card color-${note.color}" data-slug="${escapeHtml(note.slug)}">
+  return `<li class="card color-${note.color}" data-slug="${escapeHtml(note.slug)}"${note.hidden ? ' data-hidden hidden' : ''}>
 <a href="/${encodeURIComponent(note.slug)}">
 <h3>${escapeHtml(note.title)}</h3>
 <p class="preview${preview ? '' : ' empty'}">${escapeHtml(preview || 'Nothing here yet.')}</p>
@@ -173,9 +176,10 @@ ${section('others', pinned.length ? 'Others' : 'Notes', others, !pinned.length)}
   });
 }
 
-const simpleHeader = `<header class="topbar">
-<a class="home-link" href="/"><span aria-hidden="true">←</span> ${SITE_TITLE}</a>
+const header = (href, label) => `<header class="topbar">
+<a class="home-link" href="${href}"><span aria-hidden="true">←</span> ${escapeHtml(label)}</a>
 </header>`;
+const simpleHeader = header('/', SITE_TITLE);
 
 const notePage = (note) =>
   layout({
@@ -183,7 +187,7 @@ const notePage = (note) =>
     description: note.description || note.text.slice(0, 160).replace(/\n/g, ' ') || note.title,
     bodyClass: 'note-page',
     script: 'note.js',
-    content: `${simpleHeader}
+    content: `${note.parentNote ? header(`/${note.parentNote.slug}`, note.parentNote.title) : simpleHeader}
 <main id="main">
 <article class="note color-${note.color}">
 <h1>${escapeHtml(note.title)}</h1>
@@ -223,6 +227,12 @@ async function build() {
     notes.push(note);
   }
   notes.sort((a, b) => a.order - b.order || a.title.localeCompare(b.title));
+
+  for (const note of notes) {
+    if (!note.parent) continue;
+    note.parentNote = notes.find((n) => n.slug === note.parent);
+    if (!note.parentNote) throw new Error(`${note.slug}.md: parent "${note.parent}" not found`);
+  }
 
   await rm(DIST, { recursive: true, force: true });
   await mkdir(DIST, { recursive: true });

@@ -28,7 +28,7 @@
     let count = 0;
     for (const card of cards) {
       const text = texts.get(card.dataset.slug) || '';
-      card.hidden = !terms.every((t) => text.includes(t));
+      card.hidden = !terms.every((t) => text.includes(t)) || ('hidden' in card.dataset && !terms.length);
       if (!card.hidden) count++;
     }
     for (const grid of grids) {
