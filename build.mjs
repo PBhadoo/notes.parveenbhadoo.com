@@ -124,7 +124,9 @@ const layout = ({ title, description, bodyClass, content, script }) => `<!doctyp
 ${script ? `<script src="/assets/${script}" defer></script>\n` : ''}</head>
 <body class="${bodyClass}">
 <a class="skip" href="#main">Skip to content</a>
+<!--email_off-->
 ${content}
+<!--/email_off-->
 </body>
 </html>
 `;
@@ -248,6 +250,7 @@ async function build() {
   });
   await writeFile(path.join(DIST, 'search-index.json'), JSON.stringify(index));
 
+  await cp(path.join(ROOT, 'static'), DIST, { recursive: true });
   for (const file of EXTRA_FILES) await copyFile(path.join(ROOT, file), path.join(DIST, file));
   console.log(`Built ${notes.length} notes into ${path.relative(process.cwd(), DIST) || '.'}`);
 }
