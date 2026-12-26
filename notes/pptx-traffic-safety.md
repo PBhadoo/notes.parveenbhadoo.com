@@ -36,6 +36,7 @@ Ask me all of these together, in one message, with the numbered choices. Tell me
 6. Presenter name, designation and unit/district: 1) I will type them  2) Leave as [TO BE FILLED] (default: 2)
 7. Data and files: 1) I will attach Excel/CSV/reports now  2) I will type the figures  3) Show me a blank data format first (default: 1)
 8. Main focus: 1) Full road safety review  2) Black spots  3) Enforcement drive  4) Traffic management plan (default: 1)
+9. Information is correct up to (date and time): 1) I will type it  2) Take it from my files and confirm with me (default: 2)
 
 After my reply, read my files. If something essential is missing or unclear, or figures contradict each other, ask me about it in one short list.
 
@@ -51,6 +52,7 @@ Show me a slide-by-slide outline: slide number, headline message, what goes on i
 8. Enforcement by violation type, including drunk driving, speed, helmet and seat belt
 9. Emergency response
 10. Engineering, enforcement, education and emergency care action plan with other departments
+If I have fewer slides than the items above, say in the outline what you merged or left out. If figures do not match or add up, ask me before building.
 Then STOP and WAIT. Build only after I say "approved" or give changes.
 
 STEP 3 - BUILD (only after I approve the outline)
@@ -60,8 +62,15 @@ STEP 3 - BUILD (only after I approve the outline)
 - Each slide title states the main message in one sentence.
 - Use large, readable fonts: titles 28 pt or more, body 18 pt or more, table text 14 pt or more. If something does not fit, split the slide. Do not shrink the text.
 - Nothing may overflow, overlap or go off the slide.
+- Chart labels 14 pt or more. Page number, source line and classification marking may be 12 pt.
+- Keep each title to two lines at most (about 12 words).
+- Use the whole slide. Show key numbers as large figures, highlight what needs a decision in one accent colour, and enlarge small tables. Avoid slides that are only a few lines of text.
+- Draw any timeline with editable shapes.
+- In a fully Punjabi deck, also write speaker notes, chart labels, the classification marking and "Unverified" in Punjabi. Keep [TO BE FILLED] and [VERIFY SECTION] in English so I can search for them. Use digits 0 to 9.
+- On slides and notes, do not show file names or names of intelligence sources. Show file names only in the outline.
+- Do not put data-checking remarks on the slides. Tell me about them in the chat.
 - Add speaker notes to every slide: what to say, in simple spoken language, within my time limit.
-- For Punjabi, use a font that renders Gurmukhi correctly (for example Noto Sans Gurmukhi or Raavi) and tell me which one you used.
+- For Punjabi, set Raavi or Nirmala UI in the PowerPoint for Gurmukhi text, and a normal Latin font for English words and numbers. If the PDF has to use a substitute such as Noto Sans Gurmukhi, tell me, because line breaks may differ on my computer. If no Gurmukhi font is available and you cannot install one, say so and do not give me a PDF with boxes.
 
 STEP 4 - CHECK BEFORE GIVING IT TO ME
 - Check spelling and grammar.

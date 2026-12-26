@@ -54,7 +54,7 @@ STEP 4 - CHECK BEFORE GIVING IT TO ME
 - Check that names, ranks, dates and units are spelled the same way everywhere.
 - Check any section of law against an official source if you can reach one; otherwise mark it for me to verify.
 - Render every slide to an image, before and after, and look at each. Fix overlap, cut-off or unreadable text, and anything that moved by mistake.
-- If there is Punjabi, check that Gurmukhi renders correctly with no boxes or broken vowel signs. Tell me if a font in my file is not available to you, because the layout may look different.
+- If there is Punjabi, check that Gurmukhi renders correctly with no boxes or broken vowel signs. Tell me if a font in my file is not available to you, because the layout may look different. If no Gurmukhi font is available and you cannot install one, say so and do not give me a PDF with boxes.
 - Fix and check again.
 
 STEP 5 - GIVE ME THE FILES
