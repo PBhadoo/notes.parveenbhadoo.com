@@ -39,6 +39,23 @@ If Claude stops in the middle, write `continue`.
 
 ## Which prompt do I pick?
 
+### Technical Services and IT
+
+| Subject | Page |
+|---|---|
+| IT project proposal | [Open](/pptx-tech-it-proposal) |
+| IT project status (CCTNS, ICJS, Dial 112) | [Open](/pptx-tech-it-status) |
+| System uptime and incidents | [Open](/pptx-tech-uptime) |
+| Cyber security status | [Open](/pptx-tech-cyber-security) |
+| CCTV and surveillance | [Open](/pptx-tech-cctv) |
+| Wireless and communication | [Open](/pptx-tech-wireless) |
+| Technical evaluation for purchase | [Open](/pptx-tech-evaluation) |
+| New application rollout and training | [Open](/pptx-tech-rollout) |
+
+You can use the [Technical Services PowerPoint template](/technical-services-template.pptx) with these: download it and upload it with the prompt. It has no emblem or logo.
+
+### Other police work
+
 | I want to present | Open this page |
 |---|---|
 | Monthly or quarterly crime figures | [Crime review](/pptx-crime-review) |

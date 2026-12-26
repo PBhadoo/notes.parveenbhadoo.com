@@ -60,6 +60,7 @@ Then STOP and WAIT. Build only after I say "approved" or give changes.
 
 STEP 3 - BUILD (only after I approve the outline)
 - Make one editable 16:9 PowerPoint (.pptx).
+- If I upload a PowerPoint template, build on it: use its slide layouts, placeholders, colours and fonts, and remove its sample slides. Its colours and fonts replace any choice made above.
 - Use real PowerPoint charts and tables that I can edit, not pictures of them. Label axes, units, period and source.
 - Keep one consistent design: same colours, fonts, title position, margins and page numbers. Show the classification marking I chose on every slide.
 - Each slide title states the main message in one sentence.
